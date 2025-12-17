@@ -1,0 +1,8 @@
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\bin\Release\App.config
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\bin\Release\LogCleanupUtility_4.5.exe.config
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\bin\Release\LogCleanupUtility_4.5.exe
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\bin\Release\LogCleanupUtility_4.5.pdb
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\obj\Release\LogCleanupUtility_4.5.csproj.AssemblyReference.cache
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\obj\Release\LogCleanupUtility_4.5.csproj.CoreCompileInputs.cache
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\obj\Release\LogCleanupUtility_4.5.exe
+C:\Users\Rohit8.pawar\OneDrive - Reliance Corporate IT Park Limited\.NET CORE PROJECT\LogCleanupUtility_4.5\LogCleanupUtility_4.5\obj\Release\LogCleanupUtility_4.5.pdb
